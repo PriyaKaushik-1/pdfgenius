@@ -1,0 +1,187 @@
+/* =====================================================
+   PDFGenius — Animations
+   ===================================================== */
+
+/* Aurora background shift */
+@keyframes aurora-shift {
+  0%   { transform: scale(1) rotate(0deg); opacity: 0.7; }
+  33%  { transform: scale(1.05) rotate(1deg); opacity: 1; }
+  66%  { transform: scale(0.98) rotate(-1deg); opacity: 0.8; }
+  100% { transform: scale(1) rotate(0deg); opacity: 0.7; }
+}
+
+/* Orb floating */
+@keyframes orb-float-1 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%       { transform: translate(30px, -20px) scale(1.05); }
+  66%       { transform: translate(-20px, 10px) scale(0.97); }
+}
+@keyframes orb-float-2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%       { transform: translate(-25px, 15px) scale(1.03); }
+  66%       { transform: translate(20px, -10px) scale(0.98); }
+}
+@keyframes orb-float-3 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%       { transform: translate(15px, -25px) scale(1.06); }
+}
+
+/* Fade in up */
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Fade in */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Scale in */
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* Slide in from right */
+@keyframes slide-in-right {
+  from { opacity: 0; transform: translateX(32px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* Slide in from left */
+@keyframes slide-in-left {
+  from { opacity: 0; transform: translateX(-32px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* Bounce pulse for drop zone */
+@keyframes drop-pulse {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.02); }
+}
+
+/* Spin for loaders */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* Progress shimmer */
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Toast slide in */
+@keyframes toast-in {
+  from { opacity: 0; transform: translateX(100%); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes toast-out {
+  from { opacity: 1; transform: translateX(0); }
+  to   { opacity: 0; transform: translateX(110%); }
+}
+
+/* Modal appear */
+@keyframes modal-backdrop-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes modal-box-in {
+  from { opacity: 0; transform: scale(0.9) translateY(-20px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* Gradient text animation */
+@keyframes gradient-flow {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Heartbeat for upload icon */
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  14%       { transform: scale(1.1); }
+  28%       { transform: scale(1); }
+  42%       { transform: scale(1.05); }
+  70%       { transform: scale(1); }
+}
+
+/* Card hover glow pulse */
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 20px rgba(99, 102, 241, 0.3); }
+  50%       { box-shadow: 0 0 40px rgba(99, 102, 241, 0.6); }
+}
+
+/* Checkmark draw */
+@keyframes check-draw {
+  from { stroke-dashoffset: 100; }
+  to   { stroke-dashoffset: 0; }
+}
+
+/* Ripple effect */
+@keyframes ripple {
+  0%   { transform: scale(0); opacity: 0.6; }
+  100% { transform: scale(4); opacity: 0; }
+}
+
+/* Staggered card entries */
+.tool-card:nth-child(1)  { animation-delay: 0ms; }
+.tool-card:nth-child(2)  { animation-delay: 40ms; }
+.tool-card:nth-child(3)  { animation-delay: 80ms; }
+.tool-card:nth-child(4)  { animation-delay: 120ms; }
+.tool-card:nth-child(5)  { animation-delay: 160ms; }
+.tool-card:nth-child(6)  { animation-delay: 200ms; }
+.tool-card:nth-child(7)  { animation-delay: 240ms; }
+.tool-card:nth-child(8)  { animation-delay: 280ms; }
+.tool-card:nth-child(9)  { animation-delay: 320ms; }
+.tool-card:nth-child(10) { animation-delay: 360ms; }
+.tool-card:nth-child(11) { animation-delay: 400ms; }
+.tool-card:nth-child(12) { animation-delay: 440ms; }
+.tool-card:nth-child(13) { animation-delay: 480ms; }
+.tool-card:nth-child(14) { animation-delay: 520ms; }
+.tool-card:nth-child(15) { animation-delay: 560ms; }
+.tool-card:nth-child(16) { animation-delay: 600ms; }
+
+/* Animated progress bar fill */
+@keyframes progress-fill {
+  from { width: 0%; }
+}
+
+/* Typing cursor blink */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+/* Notification bell */
+@keyframes bell-shake {
+  0%, 100% { transform: rotate(0); }
+  15%       { transform: rotate(10deg); }
+  30%       { transform: rotate(-10deg); }
+  45%       { transform: rotate(6deg); }
+  60%       { transform: rotate(-6deg); }
+  75%       { transform: rotate(3deg); }
+  90%       { transform: rotate(-3deg); }
+}
+
+/* Page thumbnail hover */
+@keyframes thumb-glow {
+  0%, 100% { box-shadow: 0 0 0 2px rgba(99,102,241,0.5); }
+  50%       { box-shadow: 0 0 0 3px rgba(99,102,241,0.9); }
+}
+
+/* Drag active */
+@keyframes drag-border-dance {
+  0%   { background-position: 0 0, 100% 0, 100% 100%, 0 100%; }
+  100% { background-position: 100% 0, 100% 100%, 0 100%, 0 0; }
+}
+
+/* Number counter */
+@keyframes count-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
